@@ -6,12 +6,12 @@
  */
 
 import { revalidatePath } from "next/cache";
-import { AuditInput, AuditResult, LeadCapture } from "@/types";
+import { AuditInput, AuditResult } from "@/types";
 import { runAudit } from "@/lib/audit/engine";
 import { generateAISummary } from "@/lib/ai/summary";
 import { sendAuditEmail } from "@/lib/email/service";
 import { supabaseAdmin } from "@/lib/supabase";
-import { generatePublicId, isValidEmail } from "@/lib/utils";
+import { isValidEmail } from "@/lib/utils";
 import { RateLimiterMemory } from "rate-limiter-flexible";
 
 // Rate limiter: 5 audits per IP per hour

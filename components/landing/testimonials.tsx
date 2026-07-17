@@ -26,7 +26,7 @@ export function Testimonials() {
             <Card key={t.author} className="h-full bg-gradient-to-b from-background to-muted/20">
               <CardContent className="p-6 flex flex-col h-full">
                 <Quote className="h-8 w-8 text-primary/20 mb-4" />
-                <p className="text-foreground leading-relaxed mb-6 flex-grow">"{t.quote}"</p>
+                <p className="text-foreground leading-relaxed mb-6 flex-grow">&quot;{t.quote}&quot;</p>
                 <div className="flex items-center gap-3">
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary font-semibold text-sm">{t.avatar}</div>
                   <div>

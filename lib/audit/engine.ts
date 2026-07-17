@@ -226,12 +226,10 @@ function findConsolidationOpportunities(tools: ToolEntry[]): {
   reason: string;
 }[] {
   const opportunities: { tools: ToolId[]; savings: number; reason: string }[] = [];
-  const toolIds = tools.map((t) => t.toolId);
 
   // Multiple coding tools
   const codingTools = tools.filter((t) => TOOL_CONFIGS[t.toolId].category === "coding");
   if (codingTools.length >= 2) {
-    const totalSpend = codingTools.reduce((sum, t) => sum + t.monthlySpend, 0);
     // If they have Cursor + Copilot, suggest dropping Copilot if on Cursor Pro+
     const hasCursor = codingTools.some((t) => t.toolId === "cursor" && t.planId.includes("pro"));
     const hasCopilot = codingTools.some((t) => t.toolId === "github-copilot");
@@ -333,9 +331,6 @@ export function runAudit(input: AuditInput): AuditResult {
 
     const currentPrice = tool.monthlySpend;
     const expectedPrice = planConfig.monthlyPrice * tool.seats;
-
-    // Check if they're overpaying vs listed price
-    const priceDiscrepancy = currentPrice - expectedPrice;
 
     // 1. Check for plan overkill
     if (isPlanOverkillForTeam(tool.planId, input.teamSize)) {

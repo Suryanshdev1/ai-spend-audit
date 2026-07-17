@@ -8,9 +8,7 @@ export default function NotFound() {
       <div className="text-center">
         <h1 className="text-6xl font-bold text-primary mb-4">404</h1>
         <h2 className="text-2xl font-semibold mb-4">Page not found</h2>
-        <p className="text-muted-foreground mb-8">
-          The audit report you're looking for doesn't exist or has been removed.
-        </p>
+        <p className="text-muted-foreground">The audit report you&apos;re looking for doesn&apos;t exist or has been removed.</p>
         <Button asChild>
           <Link href="/">
             <ArrowLeft className="mr-2 h-4 w-4" />

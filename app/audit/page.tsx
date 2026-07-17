@@ -15,8 +15,9 @@ export default function AuditPage() {
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">
               AI Spend Audit
             </h1>
-            <p className="text-lg text-muted-foreground">
-              Tell us about your AI stack and we'll find your savings. Takes 60 seconds.
+            <p className="text-lg
+            text-muted-foreground">
+            Tell us about your AI stack and we&apos;ll find your savings. Takes 60 seconds.
             </p>
           </div>
           <AuditForm />
