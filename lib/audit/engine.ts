@@ -26,8 +26,7 @@ import {
   TOOL_CONFIGS, 
   getPlanConfig, 
   getMonthlyPrice, 
-  getPlanName,
-  getToolPlans 
+  getPlanName 
 } from "@/lib/pricing/data";
 import { generateId, generatePublicId, calculatePercentageChange } from "@/lib/utils";
 

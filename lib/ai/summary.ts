@@ -118,7 +118,6 @@ export async function generateAISummary(result: AuditResult): Promise<string> {
   }
 
   // Final fallback: template
-  console.log("AI APIs unavailable, using template fallback");
   return generateTemplateSummary(result);
 }
 

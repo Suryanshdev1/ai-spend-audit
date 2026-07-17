@@ -1,4 +1,4 @@
-import { ToolId, PlanId, PricingTier } from "@/types/pricing";
+import { ToolId, PlanId } from "@/types/pricing";
 
 /**
  * Centralized pricing configuration for all supported AI tools.
