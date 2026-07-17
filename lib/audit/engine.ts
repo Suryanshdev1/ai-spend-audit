@@ -330,7 +330,6 @@ export function runAudit(input: AuditInput): AuditResult {
     if (!planConfig) continue;
 
     const currentPrice = tool.monthlySpend;
-    const expectedPrice = planConfig.monthlyPrice * tool.seats;
 
     // 1. Check for plan overkill
     if (isPlanOverkillForTeam(tool.planId, input.teamSize)) {
